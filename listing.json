@@ -4,10 +4,10 @@
   "displayNameShort": "Video Player · PlayPeek",
   "displayNameZh": "视频播放器与音乐播放器 · PlayPeek",
   "displayNameMiniZh": "视频播放器·PlayPeek",
-  "description": "Video player and audio player for the sidebar: click an MP4, MKV, AVI, WMV, FLV, MP3, FLAC or WMA file and it plays. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only.",
-  "descriptionZh": "视频播放器与音乐播放器：本地视频、音频在右侧栏点开就播，全格式音视频播放器，MP4、MKV、AVI、WMV、MP3、FLAC都支持，自带ffmpeg，装完即用。视频预览支持外挂字幕、倍速、视频截图，音频播放器带封面。不上传。",
+  "description": "Video player and audio player for the sidebar: open and play MP4, MKV, AVI, WMV, FLV, MP3, FLAC and WMA files. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only.",
+  "descriptionZh": "视频播放器与音乐播放器：本地视频、音频在右侧栏就能播放，全格式音视频播放器，MP4、MKV、AVI、WMV、MP3、FLAC都支持，自带ffmpeg，装完即用。视频预览支持外挂字幕、倍速、视频截图，音频播放器带封面。不上传。",
   "capabilities": [
-    "Play video and audio files right in the sidebar: MP4, MOV, M4V, WebM, MKV, AVI, WMV, FLV, MPG, 3GP, OGV, RMVB, MP3, WAV, FLAC, OGG, M4A, AAC, WMA, Opus, AIFF, APE, AMR and more",
+    "Play video and audio files in the sidebar: MP4, MOV, M4V, WebM, MKV, AVI, WMV, FLV, MPG, 3GP, OGV, RMVB, MP3, WAV, FLAC, OGG, M4A, AAC, WMA, Opus, AIFF, APE, AMR and more",
     "Formats the browser cannot play are converted on the fly by the ffmpeg that is installed with the plugin; nothing to download or set up, and you can still drag the progress bar",
     "External SRT, VTT and ASS subtitles, embedded text subtitles, audio track switching, 0.5x to 3x speed and full screen",
     "Save the current frame as a PNG next to the video, and see duration, resolution, codecs and bitrate",
@@ -15,7 +15,7 @@
     "Files are read by a local page on your own computer and never uploaded"
   ],
   "capabilitiesZh": [
-    "在右侧栏直接播放视频和音频：MP4、MOV、M4V、WebM、MKV、AVI、WMV、FLV、MPG、3GP、OGV、RMVB、MP3、WAV、FLAC、OGG、M4A、AAC、WMA、Opus、AIFF、APE、AMR 等",
+    "在右侧栏播放视频和音频：MP4、MOV、M4V、WebM、MKV、AVI、WMV、FLV、MPG、3GP、OGV、RMVB、MP3、WAV、FLAC、OGG、M4A、AAC、WMA、Opus、AIFF、APE、AMR 等",
     "浏览器播不了的格式由随插件装好的 ffmpeg 边转边播，不用下载、不用配置，照样可以拖进度条",
     "外挂字幕（SRT、VTT、ASS）、内嵌文字字幕、音轨切换、0.5 到 3 倍速、全屏",
     "把当前帧存成 PNG 放在视频旁边，查看时长、分辨率、编码和码率",
