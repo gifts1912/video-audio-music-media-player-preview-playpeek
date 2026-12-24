@@ -1,0 +1,91 @@
+{
+  "name": "dsh-video-audio-music-media-player-preview-playpeek",
+  "version": "0.1.0",
+  "description": "Video player and audio player for the sidebar: click an MP4, MKV, AVI, WMV, FLV, MP3, FLAC or WMA file and it plays. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only.",
+  "homepage": "https://zhiyuanv.com/playpeek.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/video-audio-music-media-player-preview-playpeek.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "视频播放器",
+    "音乐播放器",
+    "音视频播放器",
+    "音频播放器",
+    "视频播放",
+    "音频播放",
+    "视频预览",
+    "本地视频",
+    "全格式",
+    "外挂字幕",
+    "倍速",
+    "视频截图",
+    "播放器",
+    "video player",
+    "audio player",
+    "music player",
+    "media player",
+    "video preview",
+    "mkv player",
+    "player",
+    "video",
+    "audio",
+    "mp4",
+    "mkv",
+    "avi",
+    "wmv",
+    "flv",
+    "mp3",
+    "flac",
+    "playpeek"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "optionalDependencies": {
+    "playpeek-ffmpeg-darwin-arm64": "9.1.0",
+    "playpeek-ffmpeg-darwin-x64": "9.1.0",
+    "playpeek-ffmpeg-linux-x64": "9.1.0",
+    "playpeek-ffmpeg-linux-arm64": "9.1.0",
+    "playpeek-ffmpeg-win32-x64": "9.1.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

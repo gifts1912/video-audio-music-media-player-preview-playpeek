@@ -1,0 +1,50 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "playpeek",
+  "displayName": "Video Player & Audio Player · PlayPeek",
+  "version": "0.1.0",
+  "description": "Video player and audio player for the sidebar: click an MP4, MKV, AVI, WMV, FLV, MP3, FLAC or WMA file and it plays. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only.",
+  "suggestedPrompts": [
+    "Use PlayPeek in the current workspace",
+    "Run PlayPeek on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/playpeek.html",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "视频播放器",
+    "音乐播放器",
+    "音视频播放器",
+    "音频播放器",
+    "视频播放",
+    "音频播放",
+    "视频预览",
+    "本地视频",
+    "全格式",
+    "外挂字幕",
+    "倍速",
+    "视频截图",
+    "播放器",
+    "video player",
+    "audio player",
+    "music player",
+    "media player",
+    "video preview",
+    "mkv player",
+    "player",
+    "video",
+    "audio",
+    "mp4",
+    "mkv",
+    "avi",
+    "wmv",
+    "flv",
+    "mp3",
+    "flac",
+    "playpeek"
+  ]
+}
