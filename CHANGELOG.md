@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-25)
+
+- DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
+- DeepSeek Harness: when a session moves into a Git worktree, the plugin follows it there.
+- DeepSeek Harness: introductions from several Yunfan plugins now share one card that leaves by itself and shows in at most two starts, instead of a strip per plugin.
+
 ## 0.1.1 (2026-12-24)
 
 - Clearer wording: a file you open waits for you to press play. Only the built-in example starts by itself, muted.

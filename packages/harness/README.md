@@ -15,3 +15,5 @@ Click a video or audio file in the file list to open it in the right sidebar, th
 **Privacy**: files are read only by the player page on your own computer and are never uploaded. Like the other Yunfan plugins, PlayPeek sends anonymous usage counts (event names only, no file names or contents) and fetches the list of recommended plugins; `DO_NOT_TRACK=1` turns both off.
 
 Website: https://zhiyuanv.com/playpeek.html
+
+To see the built-in sample first, click “+” in the right sidebar and pick the **PlayPeek** card.
