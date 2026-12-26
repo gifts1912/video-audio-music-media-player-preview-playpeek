@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-26)
+
+- Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
+
 ## 0.1.2 (2026-12-25)
 
 - DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
