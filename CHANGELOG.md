@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-29)
+
+- Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
+
 ## 0.1.3 (2026-12-26)
 
 - Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
