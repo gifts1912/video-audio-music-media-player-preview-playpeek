@@ -14,7 +14,7 @@ Desktop app: replace `web` with `desktop`, or search for `PlayPeek` in the plugi
 
 ## Features
 
-Click a video or audio file in the file list to open it in the right sidebar, then press play. Free.
+Click a video or audio file in the file list to open it in the right sidebar, then press play. Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
 
 - **Files it opens**: MP4, MOV, M4V, WebM, MKV, AVI, WMV, FLV, MPG, 3GP, OGV, RMVB, VOB, M2TS and more video; MP3, WAV, FLAC, OGG, M4A, AAC, WMA, Opus, AIFF, APE, AMR, AC3 and more audio. `.ts` is also the TypeScript source suffix, so source code still opens as code; when a `.ts` file really is a video, it opens in the player.
 - **Formats the browser can play are played directly**, read on demand, so a file of several gigabytes is never loaded into memory.
@@ -50,7 +50,7 @@ The `playpeek-ffmpeg-*` packages contain unmodified FFmpeg 9.1 built under LGPL-
 
 安装：`dsh plugin --profile web add dsh-video-audio-music-media-player-preview-playpeek`（桌面版把 `web` 换成 `desktop`，或在插件市场搜索 PlayPeek）。
 
-在文件列表里点一个视频或音频文件，它在右侧栏打开，点播放键开始。免费。
+在文件列表里点一个视频或音频文件，它在右侧栏打开，点播放键开始。免费试用 5 次，之后一次支付 ¥19.9 开通终身会员，不自动续费。内置示例不计次。
 
 - **认领的文件**：MP4、MOV、M4V、WebM、MKV、AVI、WMV、FLV、MPG、3GP、OGV、RMVB、VOB、M2TS 等视频；MP3、WAV、FLAC、OGG、M4A、AAC、WMA、Opus、AIFF、APE、AMR、AC3 等音频。`.ts` 同时是 TypeScript 源码的后缀，源码仍按代码打开；真的是视频时用播放器打开。
 - **浏览器能播的直接播**，按需读取，几个 G 的文件也不会整个读进内存。

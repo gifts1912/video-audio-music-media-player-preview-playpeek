@@ -1,6 +1,6 @@
 # Video Player & Audio Player · PlayPeek (`dsh-video-audio-music-media-player-preview-playpeek`)
 
-Click a video or audio file in the file list to open it in the right sidebar, then press play. Free.
+Click a video or audio file in the file list to open it in the right sidebar, then press play. Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
 
 - **Files it opens**: MP4, MOV, M4V, WebM, MKV, AVI, WMV, FLV, MPG, 3GP, OGV, RMVB, VOB, M2TS and more video; MP3, WAV, FLAC, OGG, M4A, AAC, WMA, Opus, AIFF, APE, AMR, AC3 and more audio. `.ts` is also the TypeScript source suffix, so source code still opens as code; when a `.ts` file really is a video, it opens in the player.
 - **Formats the browser can play are played directly**, read on demand, so a file of several gigabytes is never loaded into memory.

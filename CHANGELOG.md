@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5 (2026-12-29)
+
+- Try PlayPeek with 5 files for free. Unlock lifetime access for ¥19.9 with a one-time payment. Built-in demos do not count.
+- PlayPeek 可免费试用 5 次，内置示例不计次。一次支付 ¥19.9 开通终身会员，无需续费。
+
 ## 0.1.4 (2026-12-29)
 
 - Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
