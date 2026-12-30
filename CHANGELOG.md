@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.7 — 2026-12-30
+
+更新公共组件，支持服务端配置相关工具推荐。
+
+Update shared plugin components and support remotely configured related tools.
+
 ## 0.1.6 (2026-12-30)
 
 - Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
