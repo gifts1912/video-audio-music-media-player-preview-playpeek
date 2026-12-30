@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (2026-12-30)
+
+- Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
+
 ## 0.1.5 (2026-12-29)
 
 - Try PlayPeek with 5 files for free. Unlock lifetime access for ¥19.9 with a one-time payment. Built-in demos do not count.

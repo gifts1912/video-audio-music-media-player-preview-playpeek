@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "playpeek",
   "displayName": "Video Player & Audio Player · PlayPeek",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Video player and audio player for the sidebar: open and play MP4, MKV, AVI, WMV, FLV, MP3, FLAC and WMA files. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only.",
   "suggestedPrompts": [
     "Use PlayPeek in the current workspace",
