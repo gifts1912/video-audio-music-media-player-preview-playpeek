@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.9 — 2026-12-31
+
+从 DeepSeek Harness 左侧栏直接打开 PlayPeek，在主区域使用，点“返回对话”即可回到会话。原来的右侧栏入口继续保留。 支持从本机选择和拖入音视频，改进首次播放、字幕和兼容打开体验。免费试用 5 次，之后 ¥39.9 一次买断，已有终身会员权益不变。
+
+Open PlayPeek from the DeepSeek Harness left sidebar and return to chat from the main panel. The right sidebar remains available. Choose or drop local files, with improved first playback, subtitles and compatibility options. Five free uses, then CNY 39.90 for lifetime access. Existing lifetime access is unchanged.
+
 ## 0.1.8 — 2026-12-30
 
 改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。

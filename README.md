@@ -14,7 +14,7 @@ Desktop app: replace `web` with `desktop`, or search for `PlayPeek` in the plugi
 
 ## Features
 
-Click a video or audio file in the file list to open it in the right sidebar, then press play. Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
+Click a video or audio file in the file list to open it in the right sidebar, then press play. Try 5 files for free, then pay ¥39.9 once for lifetime access. Built-in examples do not count.
 
 - **Files it opens**: MP4, MOV, M4V, WebM, MKV, AVI, WMV, FLV, MPG, 3GP, OGV, RMVB, VOB, M2TS and more video; MP3, WAV, FLAC, OGG, M4A, AAC, WMA, Opus, AIFF, APE, AMR, AC3 and more audio. `.ts` is also the TypeScript source suffix, so source code still opens as code; when a `.ts` file really is a video, it opens in the player.
 - **Formats the browser can play are played directly**, read on demand, so a file of several gigabytes is never loaded into memory.
@@ -22,7 +22,7 @@ Click a video or audio file in the file list to open it in the right sidebar, th
 - **While playing**: speed (0.5x to 3x), volume, full screen, external subtitles (SRT, VTT, ASS with the same name) and embedded text subtitles, audio track switching, saving the current frame as a PNG next to the video, and file info (duration, resolution, codecs, bitrate).
 - **Audio**: cover art, title, artist and a waveform you can click to seek.
 - Switch to another tab and come back: it picks up where you left off.
-- No file at hand? Click "Try the example" in the hint at the bottom right.
+- Click "Open player" in the welcome hint or select PlayPeek in a new sidebar tab. Choose “Open video or audio” or drop files to create a session playlist of up to 20 items. For transcoding or sidecar subtitles, use Compatibility mode or Workspace files.
 
 **Limits**: bitmap subtitles (Blu-ray PGS, DVD) cannot be shown; DRM-protected files cannot be played; whether HEVC (H.265) video plays directly depends on hardware decoding on this computer, and it is transcoded otherwise.
 
@@ -50,15 +50,15 @@ The `playpeek-ffmpeg-*` packages contain unmodified FFmpeg 9.1 built under LGPL-
 
 安装：`dsh plugin --profile web add dsh-video-audio-music-media-player-preview-playpeek`（桌面版把 `web` 换成 `desktop`，或在插件市场搜索 PlayPeek）。
 
-在文件列表里点一个视频或音频文件，它在右侧栏打开，点播放键开始。免费试用 5 次，之后一次支付 ¥19.9 开通终身会员，不自动续费。内置示例不计次。
+在文件列表里点一个视频或音频文件，它在右侧栏打开，点播放键开始。免费试用 5 次，之后一次支付 ¥39.9 开通终身会员，不自动续费。成功起播才计次，同一文件两小时内重播不重复扣次。内置示例不计次。
 
 - **认领的文件**：MP4、MOV、M4V、WebM、MKV、AVI、WMV、FLV、MPG、3GP、OGV、RMVB、VOB、M2TS 等视频；MP3、WAV、FLAC、OGG、M4A、AAC、WMA、Opus、AIFF、APE、AMR、AC3 等音频。`.ts` 同时是 TypeScript 源码的后缀，源码仍按代码打开；真的是视频时用播放器打开。
 - **浏览器能播的直接播**，按需读取，几个 G 的文件也不会整个读进内存。
 - **浏览器播不了的**（AVI、WMV、FLV、RMVB、APE、WMA 等）由本机的 ffmpeg 边转边播，可以拖进度条。ffmpeg 随插件一起装好（Mac、Windows、Linux 各有对应的一份），不用下载、不用配置。
-- **播放时**：倍速（0.5 到 3 倍）、音量、全屏、外挂字幕（同名的 SRT、VTT、ASS）和内嵌文字字幕、音轨切换、截取当前帧（存成 PNG 放在视频旁边）、文件信息（时长、分辨率、编码、码率）。
+- **播放时**：倍速（0.5 到 3 倍）、音量、全屏、外挂字幕（同名的 SRT、VTT、ASS）和内嵌文字字幕、音轨切换、复制当前帧或保存 PNG（工作区文件保存到视频旁，浏览器选择的文件使用下载）、文件信息（时长、分辨率、编码、码率）。
 - **音频**：封面、标题、歌手和可以点着跳转的波形。
 - 切到别的标签页再回来，从上次的位置接着播。
-- 没有文件也可以试：右下角的提示里点“体验示例”。
+- 在欢迎提示中点“打开播放器”，或在右侧栏新标签页选择 PlayPeek。点“打开视频或音频文件”或直接拖入，支持多选与连播。本次列表最多保留 20 个文件，关闭面板后清空。需要转码或外挂字幕时，使用“兼容打开”或从工作区打开。
 
 **边界**：图形字幕（蓝光 PGS、DVD 字幕）显示不了；受版权保护（DRM）的文件播不了；HEVC（H.265）视频能否直接播取决于这台电脑有没有硬件解码，不能时自动改为转码。
 

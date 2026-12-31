@@ -1,6 +1,6 @@
 {
   "name": "dsh-video-audio-music-media-player-preview-playpeek",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Video player and audio player for the sidebar: open and play MP4, MKV, AVI, WMV, FLV, MP3, FLAC and WMA files. A media player and music player with video preview, subtitles, speed and frame capture. ffmpeg included. Local only.",
   "homepage": "https://zhiyuanv.com/playpeek.html",
   "repository": {
